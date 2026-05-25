@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podsumowanie</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="car-box">
+
+<h1>Podsumowanie</h1>
+
+<p>Auto: <span id="car"></span></p>
+<p>Typ: <span id="type"></span></p>
+<p>Dni: <span id="days"></span></p>
+<p>Wynajem: <span id="rent"></span></p>
+<p>Cena auta: <span id="carPrice"></span></p>
+<p>Łącznie: <span id="total"></span></p>
+
+<hr>
+
+<h2>Dane klienta</h2>
+
+<p>Imię i nazwisko: <span id="client"></span></p>
+<p>Email: <span id="mail"></span></p>
+<p>Telefon: <span id="tel"></span></p>
+
+<br>
+
+<button class="btn" onclick="reserveFinal()">Potwierdź</button>
+
+<p id="status"></p>
+
+</div>
+
+<script>
+
+document.getElementById("car").innerText =
+localStorage.getItem("carName");
+
+document.getElementById("type").innerText =
+localStorage.getItem("type");
+
+document.getElementById("days").innerText =
+localStorage.getItem("days");
+
+document.getElementById("rent").innerText =
+localStorage.getItem("rent");
+
+document.getElementById("carPrice").innerText =
+localStorage.getItem("carPrice");
+
+document.getElementById("total").innerText =
+localStorage.getItem("final");
+
+document.getElementById("client").innerText =
+localStorage.getItem("clientName");
+
+document.getElementById("mail").innerText =
+localStorage.getItem("clientEmail");
+
+document.getElementById("tel").innerText =
+localStorage.getItem("clientPhone");
+
+function reserveFinal(){
+
+document.querySelector(".car-box").innerHTML =
+"<h1 style='color:lime'>Rezerwacja zapisana ✔</h1>";
+
+}
+
+</script>
+
+</body>
+</html>
